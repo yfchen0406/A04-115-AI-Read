@@ -23,6 +23,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.3/css/all.css" rel="stylesheet"> -->
 
+  <!-- 自己的CSS，到1141202才發現這個沒有拉進來 -->
+  <link rel="stylesheet" href="/css/F01-1-note.css">
   <!-- 自己的CSS -->
   <link rel="stylesheet" href="/css/B01-Bootstrap.css">
   <link rel="stylesheet" href="/css/all.css">
@@ -241,7 +243,7 @@
         <!-- 九年級生的黃金新賽道 -->
         <!-- <h2 id="1-1" class=" yf-font1"><img class="icon" src="./images/A01-icon/generative.webp"> -->
         <h2 id="1-7" class=" yf-font1"><i class="fa-solid fa-newspaper"></i>
-          <strong class="yf-code2 text-danger">九年級生的黃金新賽道</strong>
+          <strong class="yf-code2 text-danger">九年級生的高難度VS黃金新賽道</strong>
         </h2>
         <div class="container-fluid">
           <div id="a1-7" class="row" style="align-items: flex-start;">
@@ -261,7 +263,7 @@
         <hr>
         <!-- 九年級生的高難度人生 -->
         <!-- <h2 id="1-1" class=" yf-font1"><img class="icon" src="./images/A01-icon/generative.webp"> -->
-        <h2 id="1-6" class=" yf-font1"><i class="fa-solid fa-newspaper"></i>
+        <!-- <h2 id="1-6" class=" yf-font1"><i class="fa-solid fa-newspaper"></i>
           <strong class="yf-code2 text-success">九年級生的高難度人生</strong>
         </h2>
         <div class="container-fluid">
@@ -279,7 +281,7 @@
           </div>
         </div>
         <br>
-        <hr>
+        <hr> -->
 
 
         <!-- 五年級生的黃金時代 -->
@@ -347,6 +349,106 @@
         </div>
         <br>
         <hr>
+        <!-- <h2 id="1-4" class=" yf-font1"><img class="icon" src="./images/A01-icon/generative.webp"> -->
+        <h2 id="1-9" class=" yf-font1"><i class="fa-solid fa-scale-balanced"></i>
+          <strong class="yf-code2">台灣四十年變遷</strong>
+        </h2>
+        <div class="container-fluid">
+          <div id="a1-9" class="row" style="align-items: flex-start;">
+            <div class="col-sm-2 p-1" v-for="item in arr">
+              <figure>
+                <a :href="item.pic1" target="_blank">
+                  <img class="rounded float-end yf-border-radius" :src="item.pic1s" style="width:100%">
+                </a>
+                <h6>
+                  <figcaption class="text-center text-primary yf-font1">{{item.dec1}}</figcaption>
+                </h6>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <br>
+        <hr>
+        <!-- 以下版本可以空格，換句話說就是跳行-->
+        <!-- <h2 id="1-2" class=" yf-font1"><img class="icon" src="./images/A01-icon/chat-gpt.webp"> -->
+        <h2 id="1-6" class=" yf-font1"><i class="fa-solid fa-clock-rotate-left"></i>
+          <strong class="yf-code2"> 兩岸政治與統獨~1|身分認同系列</strong>
+        </h2>
+        <div class="container-fluid">
+          <div id="a1-6" class="row" style="align-items: flex-start;">
+            <div class="col-sm-2 p-1" v-for="item in arr">
+              <figure v-if="item.pic1s"> <!-- ← 只在這裡加 v-if="item.pic1s" -->
+                <a :href="item.pic1" target="_blank">
+                  <img class="rounded float-end yf-border-radius" :src="item.pic1s" style="width:100%">
+                </a>
+                <h6>
+                  <figcaption class="text-center text-primary yf-font1">{{item.dec1}}</figcaption>
+                </h6>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <br>
+        <hr>
+        <h2 id="1-12" class=" yf-font1"><i class="fa-solid fa-clock-rotate-left"></i>
+          <strong class="yf-code2"> 兩岸政治與統獨~2|統獨與維持現狀系列</strong>
+        </h2>
+        <div class="container-fluid">
+          <div id="a1-12" class="row" style="align-items: flex-start;">
+            <div class="col-sm-2 p-1" v-for="item in arr">
+              <figure v-if="item.pic1s"> <!-- ← 只在這裡加 v-if="item.pic1s" -->
+                <a :href="item.pic1" target="_blank">
+                  <img class="rounded float-end yf-border-radius" :src="item.pic1s" style="width:100%">
+                </a>
+                <h6>
+                  <figcaption class="text-center text-primary yf-font1">{{item.dec1}}</figcaption>
+                </h6>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <br>
+        <hr>
+        <h2 id="1-13" class=" yf-font1"><i class="fa-solid fa-clock-rotate-left"></i>
+          <strong class="yf-code2"> 兩岸政治與統獨~3｜政黨與兩岸論述</strong>
+        </h2>
+        <div class="container-fluid">
+          <div id="a1-13" class="row" style="align-items: flex-start;">
+            <div class="col-sm-2 p-1" v-for="item in arr">
+              <figure v-if="item.pic1s"> <!-- ← 只在這裡加 v-if="item.pic1s" -->
+                <a :href="item.pic1" target="_blank">
+                  <img class="rounded float-end yf-border-radius" :src="item.pic1s" style="width:100%">
+                </a>
+                <h6>
+                  <figcaption class="text-center text-primary yf-font1">{{item.dec1}}</figcaption>
+                </h6>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <br>
+        <hr>
+        <h2 id="1-14" class=" yf-font1"><i class="fa-solid fa-clock-rotate-left"></i>
+          <strong class="yf-code2"> 兩岸政治與統獨~4｜交流與往來</strong>
+        </h2>
+        <div class="container-fluid">
+          <div id="a1-14" class="row" style="align-items: flex-start;">
+            <div class="col-sm-2 p-1" v-for="item in arr">
+              <figure v-if="item.pic1s"> <!-- ← 只在這裡加 v-if="item.pic1s" -->
+                <a :href="item.pic1" target="_blank">
+                  <img class="rounded float-end yf-border-radius" :src="item.pic1s" style="width:100%">
+                </a>
+                <h6>
+                  <figcaption class="text-center text-primary yf-font1">{{item.dec1}}</figcaption>
+                </h6>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <br>
+        <hr>
+
+
 
 
         <!-- <h2 id="1-1" class=" yf-font1"><img class="icon" src="./images/A01-icon/generative.webp"> -->
@@ -691,21 +793,6 @@
             pic1s: './images/R029-10P.webp',
             dec1: 'R029-10.九年級生的黃金新賽道 10 ~ 台灣十大「九年級生這一生最值得期待的十個時代機會」 ~ 115.10.06',
           },
-
-
-        ]);
-        // 返回數據和方法
-        return {
-          arr,
-        };
-      }
-    }).mount('#a1-7')
-
-    // AI提示詞
-    const app6 = createApp({
-      setup() {
-        // 使用 ref 定義響應式狀態（陣列）
-        const arr = ref([
           // R028-ALL.九年級生的高難度人生系列 ~各級索引 ~ 115.10.11
           {
             pic1: '/C01-AI-Codex-2026/R28-Taiwan_00s_Gen_Hard_Life/R28-ALL-Taiwan_00s_Gen_Hard_Life_Intro_Index-1150930/index.html',
@@ -782,6 +869,132 @@
             pic1s: './images/R028-10G.webp',
             dec1: 'R028-10.九年級生的高難度人生 10 ~ 台灣十大「九年級生這一生最可能承擔的時代代價」 ~ 115.10.10',
           },
+
+        ]);
+        // 返回數據和方法
+        return {
+          arr,
+        };
+      }
+    }).mount('#a1-7')
+
+    // 身分認同系列
+    const app6 = createApp({
+      setup() {
+        // 使用 ref 定義響應式狀態（陣列）
+        const arr = ref([
+          //  兩岸政治與統獨
+          {
+            pic1: 'https://youtu.be/mgzifgqQBU0',
+            pic1s: './images/U010/CS001-1.webp',
+            dec1: '01｜身份認同~CS001~台灣十大「中國人認同變化的日常觀察',
+          },
+          {
+            pic1: 'https://youtu.be/7YPrdQ8SOF8',
+            pic1s: './images/U010/CS002-1.webp',
+            dec1: '01｜身份認同~CS002~台灣十大「台灣人認同中的差異與彈性」',
+          },
+          {
+            pic1: 'https://youtu.be/BFeZAkHt49A',
+            pic1s: './images/U010/CS003-1.webp',
+            dec1: '01｜身份認同~CS003~台灣十大「雙重認同者的處境」',
+          },
+          {
+            pic1: 'https://youtu.be/n1O7jze4MuI',
+            pic1s: './images/U010/CS004-1.webp',
+            dec1: '01｜身份認同~CS004~台灣十大「我當然是台灣人但仍有疑問」',
+          },
+          {
+            pic1: 'https://youtu.be/6T0epRKKXn0',
+            pic1s: './images/U010/CS005-1.webp',
+            dec1: '01｜身份認同~CS005~台灣十大「省籍作為身分標籤的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/fWRQg03MA3g',
+            pic1s: './images/U010/CS006-1.webp',
+            dec1: '01｜身份認同~CS006~台灣十大「外省第二代與第三代的認同重寫」',
+          },
+          {
+            pic1: 'https://youtu.be/rja2KZeBAmE',
+            pic1s: './images/U010/CS007-1.webp',
+            dec1: '01｜身份認同~CS007~台灣十大「中華文化與中國人身分的區分」',
+          },
+          {
+            pic1: 'https://youtu.be/ZZPLApmWh24',
+            pic1s: './images/U010/CS008-1.webp',
+            dec1: '01｜身份認同~CS008~台灣十大「護照名稱與身分認同」',
+          },
+          {
+            pic1: 'https://youtu.be/dpfQ1mY5z80',
+            pic1s: './images/U010/CS009-1.webp',
+            dec1: '01｜身份認同~CS009~台灣十大「國族認同與文化認同分家的現象」',
+          },
+          {
+            pic1: 'https://youtu.be/nb66tqHmlBc',
+            pic1s: './images/U010/CS010-1.webp',
+            dec1: '01｜身份認同~CS010~台灣十大「祖籍作為戶政資料的意義」',
+          },
+          {
+            pic1: '',
+            pic1s: '',
+            dec1: '',
+          },
+          {
+            pic1: '',
+            pic1s: '',
+            dec1: '',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS011-1.webp',
+            dec1: '01｜身份認同~CS011-台灣十大「認同表態的世代差異」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS012-1.webp',
+            dec1: '01｜身份認同~CS012-台灣十大「中國人認同在台灣的表達處境」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS013-1.webp',
+            dec1: '01｜身份認同~CS013-台灣十大「台灣人認同的邊界」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS014-1.webp',
+            dec1: '01｜身份認同~CS014-台灣十大「新住民第二代的認同拼圖」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS015-1.webp',
+            dec1: '01｜身份認同~CS015-台灣十大「身分認同如何形成」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS016-1.webp',
+            dec1: '01｜身份認同~CS016-台灣十大「自稱中國人在台灣的經驗」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS017-1.webp',
+            dec1: '01｜身份認同~CS017-台灣十大「台灣人認同中的政治與非政治成分」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS018-1.webp',
+            dec1: '01｜身份認同~CS018-台灣十大「認同民調測不到的東西」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS019-1.webp',
+            dec1: '01｜身份認同~CS019-台灣十大「認同變化與兩岸對話」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS020-1.webp',
+            dec1: '01｜身份認同~CS020-台灣十大「不同認同下的兩岸討論」',
+          },
+
         ]);
 
         // 返回數據和方法
@@ -790,6 +1003,173 @@
         };
       }
     }).mount('#a1-6')
+
+
+    // 統獨與維持現狀系列
+    const app12 = createApp({
+      setup() {
+        // 使用 ref 定義響應式狀態（陣列）
+        const arr = ref([
+
+          {
+            pic1: 'https://youtu.be/WlsC0yAoaR8',
+            pic1s: './images/U010/CS021-C.webp',
+            dec1: '02｜統獨與維持現狀~CS021~台灣十大「永遠維持現狀的不同意思」',
+          },
+          {
+            pic1: 'https://youtu.be/LostxEFCcYw',
+            pic1s: './images/U010/CS022-C.webp',
+            dec1: '02｜統獨與維持現狀~CS022~台灣十大「維持現狀與以後再決定的差距」',
+          },
+          {
+            pic1: 'https://youtu.be/pHmeC1y_CuM',
+            pic1s: './images/U010/CS023-C.webp',
+            dec1: '02｜統獨與維持現狀~CS023~台灣十大「獨立主張變化的可能因素」',
+          },
+          {
+            pic1: 'https://youtu.be/FNZbwHR6pb4',
+            pic1s: './images/U010/CS024-C.webp',
+            dec1: '02｜統獨與維持現狀~CS024~台灣十大「統一主張變化的調查訊號」',
+          },
+          {
+            pic1: 'https://youtu.be/GENUuA7uksE',
+            pic1s: './images/U010/CS025-C.webp',
+            dec1: '02｜統獨與維持現狀~CS025~台灣十大「盡快統一選項的世代差異」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS026-C.webp',
+            dec1: '02｜統獨與維持現狀~CS026~台灣十大「現狀派的內部差異」',
+          },
+          {
+            pic1: 'https://youtu.be/Ry9mMSzg1xw',
+            pic1s: './images/U010/CS027-C.webp',
+            dec1: '02｜統獨與維持現狀~CS027~台灣十大「獨立表達的社會環境變化」',
+          },
+          {
+            pic1: 'https://youtu.be/ao91nvBb0ok',
+            pic1s: './images/U010/CS028-C.webp',
+            dec1: '02｜統獨與維持現狀~CS028~台灣十大「不願統一與戰爭風險的取捨」',
+          },
+          {
+            pic1: 'https://youtu.be/B-U8reZFLls',
+            pic1s: './images/U010/CS029-C.webp',
+            dec1: '02｜統獨與維持現狀~CS029~台灣十大「統獨光譜的描述能力」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS030-C.webp',
+            dec1: '02｜統獨與維持現狀~CS030~台灣十大「維持現狀的可能代價」',
+          },
+          {
+            pic1: '',
+            pic1s: '',
+            dec1: '',
+          },
+          {
+            pic1: '',
+            pic1s: '',
+            dec1: '',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS031-1.webp',
+            dec1: '02｜統獨與維持現狀~CS031~台灣十大「獨立主張支持者的社會組成」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS032-1.webp',
+            dec1: '02｜統獨與維持現狀~CS032~台灣十大「統一主張在公共討論中的位置」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS033-1.webp',
+            dec1: '02｜統獨與維持現狀~CS033~台灣十大「統獨民調題目設計的限制」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS034-1.webp',
+            dec1: '02｜統獨與維持現狀~CS034~台灣十大「現狀焦慮的來源」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS035-1.webp',
+            dec1: '02｜統獨與維持現狀~CS035~台灣十大「獨立主張的歷史變化」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS036-1.webp',
+            dec1: '02｜統獨與維持現狀~CS036~台灣十大「統一主張的歷史變化」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS037-1.webp',
+            dec1: '02｜統獨與維持現狀~CS037~台灣十大「光譜之外的民意」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS038-1.webp',
+            dec1: '02｜統獨與維持現狀~CS038~台灣十大「維持現狀能維持多久」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS039-1.webp',
+            dec1: '02｜統獨與維持現狀~CS039~台灣十大「統獨之外的兩岸想像」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U010/CS040-1.webp',
+            dec1: '02｜統獨與維持現狀~CS040~台灣十大「現狀如何被各方行動影響」',
+          },
+
+
+
+        ]);
+
+        // 返回數據和方法
+        return {
+          arr,
+        };
+      }
+    }).mount('#a1-12')
+
+
+
+    //03｜政黨與兩岸論述
+    const app13 = createApp({
+      setup() {
+        // 使用 ref 定義響應式狀態（陣列）
+        const arr = ref([
+
+
+
+        ]);
+
+        // 返回數據和方法
+        return {
+          arr,
+        };
+      }
+    }).mount('#a1-13')
+
+
+
+    //04｜交流與往來
+    const app14 = createApp({
+      setup() {
+        // 使用 ref 定義響應式狀態（陣列）
+        const arr = ref([
+
+
+
+        ]);
+
+        // 返回數據和方法
+        return {
+          arr,
+        };
+      }
+    }).mount('#a1-14')
 
 
     const app5 = createApp({
@@ -1402,8 +1782,57 @@
       setup() {
         // 使用 ref 定義響應式狀態（陣列）
         const arr = ref([
-
-
+          // 台灣四十年變遷
+          {
+            pic1: 'https://youtu.be/7HviMY3wnNs',
+            pic1s: './images/U009/T40001.webp',
+            dec1: '青春與學生生活 第01集~台灣十大「十八歲那年的放學後與今天」',
+          },
+          {
+            pic1: 'https://youtu.be/c6MLf8XEeEQ',
+            pic1s: './images/U009/T40002.webp',
+            dec1: '青春與學生生活 第02集~台灣十大「四十年來書包與制服的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/InQ4Hg7xvG4',
+            pic1s: './images/U009/T40003.webp',
+            dec1: '青春與學生生活 第03集~台灣十大「四十年來上學交通的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/YppBthb9y9Q',
+            pic1s: './images/U009/T40004.webp',
+            dec1: '青春與學生生活 第04集~台灣十大「四十年來班級座位的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/YppBthb9y9Q',
+            pic1s: './images/U009/T40005.webp',
+            dec1: '青春與學生生活 第05集~台灣十大「四十年來老師點名的變化」',
+          },
+          {
+            pic1: '',
+            pic1s: './images/U009/T40006.webp',
+            dec1: '青春與學生生活 第06集~台灣十大「四十年來升旗典禮的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/jjU4LyEamL8',
+            pic1s: './images/U009/T40007.webp',
+            dec1: '青春與學生生活 第07集~台灣十大「四十年來午餐方式的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/iCQlQsrvGwg',
+            pic1s: './images/U009/T40008.webp',
+            dec1: '青春與學生生活 第08集~台灣十大「四十年來課後社團的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/QEwZeBNJ5ro',
+            pic1s: './images/U009/T40009.webp',
+            dec1: '青春與學生生活 第09集~台灣十大「四十年來同學聚會的變化」',
+          },
+          {
+            pic1: 'https://youtu.be/AQ19ocxbSTo',
+            pic1s: './images/U009/T40010.webp',
+            dec1: '青春與學生生活 第10集~台灣十大「四十年來日記與聯絡簿的變化」',
+          },
 
         ]);
 
